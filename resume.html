@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Bilingual Resume</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #333; color: #fff; padding: 20px; text-align: center; }
+        section { margin: 20px; padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+        h2 { color: #333; }
+        .data-container { margin-bottom: 20px; }
+        .editable { display: none; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Your Name</h1>
+        <p>Your Profession</p>
+        <button onclick="toggleEdit()">Edit</button>
+    </header>
+    <section>
+        <h2>Hero Section</h2>
+        <div class="data-container">
+            <p class="display">Welcome to my bilingual resume!</p>
+            <input type="text" class="editable" placeholder="Enter welcome text...">
+        </div>
+    </section>
+    <section>
+        <h2>Education</h2>
+        <div class="data-container">
+            <p class="display">Your Education Background</p>
+            <input type="text" class="editable" placeholder="Enter education details...">
+        </div>
+    </section>
+    <section>
+        <h2>Experience</h2>
+        <div class="data-container">
+            <p class="display">Your Work Experience</p>
+            <input type="text" class="editable" placeholder="Enter work experience...">
+        </div>
+    </section>
+    <section>
+        <h2>Projects</h2>
+        <div class="data-container">
+            <p class="display">Your Projects</p>
+            <input type="text" class="editable" placeholder="Enter projects...">
+        </div>
+    </section>
+    <section>
+        <h2>Awards</h2>
+        <div class="data-container">
+            <p class="display">Your Awards</p>
+            <input type="text" class="editable" placeholder="Enter awards...">
+        </div>
+    </section>
+    <script>
+        function toggleEdit() {
+            const displays = document.querySelectorAll('.display');
+            const edits = document.querySelectorAll('.editable');
+            displays.forEach(d => d.style.display = d.style.display === 'none' ? 'block' : 'none');
+            edits.forEach(e => e.style.display = e.style.display === 'none' ? 'block' : 'none');
+        }
+    </script>
+</body>
+</html>
